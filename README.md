@@ -32,3 +32,7 @@ For the Hard Conversations Checklist, spend 10 minutes on the Before list and wr
 ## Status
 
 The scoring, the one-day and one-week timings and the texture-to-section map in the Tool Fit Checklist are my suggestions. Nobody has validated them. Sources I only checked as bibliographic records are marked in [sources.md](sources.md).
+
+## License
+
+[CC BY 4.0](LICENSE). You can copy, adapt and share these checklists, including at work, as long as you credit Ali Awan and link back here.
